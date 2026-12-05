@@ -1,6 +1,6 @@
 # Dashboard Preview Image for the above project.
 
-<img width="1433" alt="Dashboard Image" src="Dashboard Image.png">
+<img width="1433" alt="Dashboard Image" src="DashBoard%20Image.png">
 
 # **Ecommerce Sales Analysis Dashboard**
 
